@@ -54,9 +54,7 @@ The analysis was performed using R and includes the following steps:
 
 This visualization presents the 50 genes with the highest positive and 50 genes with the highest negative descriptive log2 fold changes.
 
-Red bars represent upregulated genes, while blue bars represent downregulated genes.
-
-![Top 100 Genes by Descriptive Log2 Fold Change](results/figures/Barplot100downup.jpeg)
+![Top 100 Differentially Expressed Genes](results/figures/Barplot100downup.jpeg)
 
 ### 2. Gene Ontology (GO) Enrichment Analysis
 
@@ -98,7 +96,7 @@ KEGG pathway enrichment analysis was conducted to identify biological pathways a
 
 The cell cycle pathway (hsa04110) was further explored using selected cell-cycle-related genes.
 
-A lollipop plot was generated to visualize the descriptive log2 fold changes of genes associated with the cell cycle pathway.
+A lollipop plot was generated to visualize the descriptive log2 fold changes of genes associated with cell-cycle regulation.
 
 ![Cell Cycle Lollipop Plot](results/figures/lollipopplotcellcyclefromKEGG.jpeg)
 
@@ -138,18 +136,15 @@ TCGA-BRCA-Bulk-RNAseq/
 │   └── README.md
 │
 └── results/
-    │
-    ├── figures/
-    │   ├── Barplot100downup.jpeg
-    │   ├── BarplotGOUP.jpeg
-    │   ├── barplotGOdown.jpeg
-    │   ├── dotplotGOdown.jpeg
-    │   ├── dotplotGOup.jpeg
-    │   ├── dotplotKEGGdown.jpeg
-    │   ├── dotplotKEGGup.jpeg
-    │   └── lollipopplotcellcyclefromKEGG.jpeg
-    │
-    └── tables/
+    └── figures/
+        ├── Barplot100downup.jpeg
+        ├── barplotGOdown.jpeg
+        ├── dotplotGOdown.jpeg
+        ├── BarplotGOUP.jpeg
+        ├── dotplotGOup.jpeg
+        ├── dotplotKEGGdown.jpeg
+        ├── dotplotKEGGup.jpeg
+        └── lollipopplotcellcyclefromKEGG.jpeg
 ```
 
 ## How to Run
@@ -158,13 +153,13 @@ TCGA-BRCA-Bulk-RNAseq/
 2. Download the two GDC STAR gene-count TSV files from the GDC Data Portal.
 3. Verify the normal and tumor sample classifications using GDC sample metadata.
 4. Place both input files in the `data/` directory.
-5. Rename the input files to `normal.tsv` and `tumor.tsv`, respectively, if required by the analysis script.
+5. Rename the input files to `normal.tsv` and `tumor.tsv`, respectively.
 6. Open `scripts/RNAseq_Analysis.R` in RStudio.
 7. Set the working directory to the repository root.
 8. Install the required R packages if they are not already installed.
 9. Run the analysis script.
 
-The script generates output tables in `results/tables/` and graphical visualizations in `results/figures/`.
+The script generates graphical visualizations in `results/figures/`.
 
 ## Important Statistical Limitations
 
@@ -186,8 +181,6 @@ Therefore:
 This project provides an exploratory comparison of gene expression between breast cancer tumor and normal breast tissue samples.
 
 The analysis focuses on gene expression changes, functional enrichment, biological pathway identification, and cell-cycle-related gene expression patterns.
-
-The results suggest potentially relevant biological processes and pathways, including cell cycle regulation, DNA replication, chromosome segregation, signaling pathways, and immune-related biological processes. These findings should be interpreted as exploratory observations rather than validated biological conclusions.
 
 Overall, this project demonstrates a computational bulk RNA-seq analysis workflow using publicly available TCGA-related data and R/Bioconductor tools.
 
