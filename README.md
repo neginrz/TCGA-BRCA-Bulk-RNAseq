@@ -136,15 +136,27 @@ TCGA-BRCA-Bulk-RNAseq/
 │   └── README.md
 │
 └── results/
-    └── figures/
-        ├── Barplot100downup.jpeg
-        ├── barplotGOdown.jpeg
-        ├── dotplotGOdown.jpeg
-        ├── BarplotGOUP.jpeg
-        ├── dotplotGOup.jpeg
-        ├── dotplotKEGGdown.jpeg
-        ├── dotplotKEGGup.jpeg
-        └── lollipopplotcellcyclefromKEGG.jpeg
+    ├── figures/
+    │   ├── Barplot100downup.jpeg
+    │   ├── barplotGOdown.jpeg
+    │   ├── dotplotGOdown.jpeg
+    │   ├── BarplotGOUP.jpeg
+    │   ├── dotplotGOup.jpeg
+    │   ├── dotplotKEGGdown.jpeg
+    │   ├── dotplotKEGGup.jpeg
+    │   └── lollipopplotcellcyclefromKEGG.jpeg
+    │
+    └── tables/
+        ├── Size_Factors.csv
+        ├── Exploratory_Gene_Expression_Comparison.csv
+        ├── Top100_Expression_Changes.csv
+        ├── Upregulated_Gene_ID_Mapping.csv
+        ├── Downregulated_Gene_ID_Mapping.csv
+        ├── GO_Upregulated.csv
+        ├── GO_Downregulated.csv
+        ├── KEGG_Upregulated.csv
+        ├── KEGG_Downregulated.csv
+        └── Cell_Cycle_Gene_Expression.csv
 ```
 
 ## How to Run
